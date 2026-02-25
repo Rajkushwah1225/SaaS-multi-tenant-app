@@ -1,0 +1,20 @@
+default: &default
+  adapter: mysql2
+  encoding: utf8mb4
+  username: raj
+  password: password123
+  host: localhost
+
+development:
+  <<: *default
+  database: saas_task_manager_development
+
+test:
+  <<: *default
+  database: saas_task_manager_test
+
+production:
+  <<: *default
+  database: saas_task_manager_production
+  username: root
+  password: <%= ENV['DATABASE_PASSWORD'] %>
