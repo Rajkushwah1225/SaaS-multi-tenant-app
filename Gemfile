@@ -74,4 +74,4 @@ gem "pundit", "~> 2.5"
 
 gem "whenever", "~> 1.1"
 
-gem "rubocop", "~> 1.84"
+gem "rubocop", "~> 1.86"
